@@ -1,0 +1,20 @@
+{
+  "google/gnm": "为计算机视觉和三维建模提供可调节的人体与头部模型。",
+  "leonxlnx/cinetic": "用编程助手把产品介绍做成演示短片，保留可继续修改的动画代码。",
+  "thysrael/horizon": "把 GitHub 热榜和新闻订阅合并成中文早报，可按兴趣筛选、去重。",
+  "fastrepl/anarlog": "会议音频可在本地转写，笔记保存在本机，适合整理会议纪要。",
+  "sickn33/agentic-awesome-skills": "按用途查找可复用的 AI 助手技能，适合搭建工作流。",
+  "immich-app/immich": "在自己的服务器上备份和管理照片与视频。",
+  "ray-lea/argus": "回看 Windows 进程资源占用历史，排查刚才是哪款软件拖慢了电脑。",
+  "0x0funky/agent-sprite-forge": "用自然语言描述想法，生成 2D 游戏角色、动作和地图。",
+  "panniantong/agent-reach": "让 AI 助手读取不同平台的公开文章和视频信息，适合做选题调研。",
+  "opendatalab/mineru": "把复杂 PDF 和办公文档转成 Markdown 或结构化数据，保留表格与公式。",
+  "openai/whisper": "把录音转成文字，支持多语言语音识别。",
+  "stablyai/orca": "在一个界面里管理多个编程助手，把开发任务分给本地或远程电脑。",
+  "nextlevelbuilder/ui-ux-pro-max-skill": "给编程助手补充界面设计指南，辅助选择颜色、字体和页面布局。",
+  "debpalash/voicestudio": "在本机处理配音、听写和语音转文字，适合整理采访与制作旁白。",
+  "alibaba/open-code-review": "在命令行里用 AI 辅助检查代码改动，帮助开发团队做代码审查。",
+  "anomalyco/opencode": "可以接入多种模型的开源编程助手。",
+  "fursonek/smooth": "自定义 Windows 11 任务栏和开始菜单。",
+  "yetone/alma": "把多个 AI 助手的任务集中到聊天界面，手机和电脑都能查看进度。"
+}

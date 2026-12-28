@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<meta name="description" content="每小时追踪 GitHub 涨星榜、AI 工具和实用软件，按日查看历史趋势。">
+<title>晨览 · 开源与科技早报</title><link rel="icon" href="./brand.svg"><link rel="stylesheet" href="./style.css">
+</head><body><header><div class="container bar"><a class="brand" href="./"><img width="38" height="38" src="./brand.svg" alt="">晨览</a><nav><a href="#finder">GitHub 趋势</a><a href="#ainews">AI 专栏</a><a href="#china">国内要闻</a><a href="#past">历史榜单</a></nav><div class="flag" id="fresh">每小时更新</div></div></header>
+<main class="container"><div id="banner" role="status"></div><section id="hero"><div class="mountain"><img src="./mountains.svg" alt=""></div>
+<div class="date" id="stamp"></div><h1>开源与科技早报</h1><p class="lede" id="summary"></p><p class="hero-note">北京时间 · 按 GitHub 公开数据整理</p></section>
+<div class="grid"><section class="box" id="finder"><div class="panelTitle"><h2>GitHub 趋势</h2><a class="more" href="https://github.com/trending?since=weekly" target="_blank" rel="noopener">官方周榜 ↗</a></div>
+<div class="searchline"><input id="q" type="search" class="forminput" aria-label="搜索项目" placeholder="搜索名称、用途或编程语言"><select id="lang" class="forminput" aria-label="编程语言"><option value="">所有语言</option></select></div>
+<div id="modes" class="tabs"><button data-mode="weekly">本周涨星</button><button data-mode="daily">今日涨星</button><button data-mode="monthly">月榜</button><button data-mode="created">近 7 天新项目</button><button data-mode="ai">AI 工具</button><button data-mode="tools">实用软件</button><button data-mode="all">全部</button></div>
+<div class="rightline"><span id="rule"></span><span id="amount" aria-live="polite"></span></div>
+<div id="items"></div><button id="more" class="readmore" hidden>再看 15 个项目 ↓</button></section>
+<aside class="side"><section id="ainews" class="box violet"><div class="sectiontitle"><h2>AI 专栏</h2><button id="allAI" class="end more">全部 AI 工具 →</button></div><div id="featured"></div></section>
+<section id="china" class="box"><div class="sectiontitle"><h2>国内要闻</h2><span class="quiet">原站直达</span></div>
+<p class="onpage">打开原站查看最新发布。</p><div id="links"></div></section>
+<section id="past" class="box"><h2>历史榜单</h2><p class="onpage">按北京时间保存每日快照。点击项目下方的「趋势」查看最近 7 天或 30 天的星数。</p><select id="dates" class="forminput" aria-label="选择榜单日期"></select></section>
+<section class="box"><h2>数据来源</h2><p class="onpage">周榜与日榜时段有重叠，不能相加。新项目按累计星数排序，榜单仅覆盖本次采集范围。</p><details><summary>查看各入口状态</summary><div id="coverage"></div></details></section></aside></div>
+<footer><span>晨览 · 公开版</span><a href="https://github.com/v56h9yywh4-blip/chenlan" target="_blank" rel="noopener">项目主页 ↗</a><a href="#hero">回到顶部 ↑</a></footer></main>
+<dialog id="trend"><div id="panel"><div class="modhead"><h2 id="name"></h2><button class="icon" id="close" aria-label="关闭">✕</button></div><div id="window" class="tabs"><button data-days="7">近 7 天</button><button data-days="30">近 30 天</button></div><div id="curve"></div></div></dialog>
+<script id="initial" type="application/json">@@DATA@@</script><script src="./site.js"></script></body></html>
